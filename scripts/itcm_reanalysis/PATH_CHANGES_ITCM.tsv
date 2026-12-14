@@ -1,0 +1,7 @@
+file	original	replacement	count
+02_limma.R	D:\Claude_code\ITCM	data/ITCM_reanalysis	1
+02_limma.R	"C:\Program Files\R\R-4.6.1\bin\x64\Rscript.exe"	Rscript	3
+02_limma.R	docs/ITCM_差異表現分析說明.md	the README of this repository	1
+03_qc_report.py	docs/ITCM_差異表現分析說明.md	the README of this repository	1
+08_v5_robust_z.R	"C:\Program Files\R\R-4.6.1\bin\x64\Rscript.exe"	Rscript	1
+10_dmso_null_check.R	"C:\Program Files\R\R-4.6.1\bin\x64\Rscript.exe"	Rscript	1
